@@ -59,6 +59,14 @@ python app.py
 
 ---
 
+## 🖼️ Projenin Görüntüsü
+
+![apartman-sikayet-sistemi](apart1.png)
+![apartman-sikayet-sistemi](apart.png)
+
+---
+
+
 ## 🗄️ Veritabanı Şeması
 
 | Tablo | Alanlar |
